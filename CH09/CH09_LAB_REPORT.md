@@ -1,13 +1,25 @@
 # Lab Report — Chapter 9: Dijkstra's Algorithm
 
-*Complete both sections and commit this file with your code.*
 
 ## Test Results
 
-*Paste your output — the costs table, the parents table, the path, and the
-negative-weight result.*
 
-```text
+
+```=== Part 1: Book's Start/A/B/Finish graph ===
+{'start': 0, 'a': 5, 'b': 2, 'finish': 6}
+{'start': None, 'a': 'b', 'b': 'start', 'finish': 'a'}
+['start', 'b', 'a', 'finish']
+=== Part 2: Twin Peaks -> Golden Gate Bridge ===
+BFS path (fewest hops):
+['twin_peaks', 'a', 'b', 'golden_gate']
+Dijkstra path (lowest cost):
+['twin_peaks', 'c', 'd', 'e', 'golden_gate']
+Dijkstra total cost:
+12
+=== Part 3: Negative-weight edge breaks Dijkstra ===
+{'start': 0, 'a': 2, 'b': -8, 'finish': 6}
+{'start': None, 'a': 'start', 'b': 'a', 'finish': 'b'}
+['start', 'a', 'b', 'finish']
 
 ```
 

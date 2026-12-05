@@ -1,10 +1,8 @@
 # Lab Report — Chapter 8: Balanced Trees
 
-*Complete both sections and commit this file with your code.*
 
 ## Test Results
 
-*Paste your output — both tree heights, comparison counts, and the AVL result.*
 
 ```text
 text=== PART 1: Basic BST operations ===[20, 30, 40, 50, 70]3True3=== PART 2: Same values, different insertion order ===Tree A height: 4Tree B height: 12Tree A in-order: [10, 20, 25, 30, 35, 40, 45, 50, 60, 65, 70, 80]Tree B in-order: [10, 20, 25, 30, 35, 40, 45, 50, 60, 65, 70, 80]Tree A search comparisons for largest value: 3Tree B search comparisons for largest value: 12=== PART 3: AVL rotations fix the shape ===AVL tree height after sorted insertion: 4=== REFLECTION ===See comments above for the reflection table.

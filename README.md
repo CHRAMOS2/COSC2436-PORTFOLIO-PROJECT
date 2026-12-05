@@ -11,7 +11,7 @@ Christian Ramos - COSC 2436, Fall 2026
 
 ## Description
 
-This portfolio brings together 12 foundational data structure and algorithm implementations completed across the semester, ranging from basic search and sorting routines to graph traversals and machine learning classification. The primary objective was gaining hands-on experience evaluating time complexity, recursive problem solving, and practical algorithmic trade-offs.
+This portfolio brings together 12 foundational data structure and algorithm implementations completed across the semester, ranging from basic search and sorting routines to graph traversals and machine learning classification. The primary objective was gaining hands-on experience evaluating time complexity, recursive problem solving, and practical algorithmic trade offs.
 
 ## Repository Structure
 

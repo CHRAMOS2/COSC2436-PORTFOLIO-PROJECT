@@ -59,8 +59,7 @@ Compressed bit count:
    - A tree is like a family tree or a folder tree where items branch out from one top spot into smaller branches and leaves. BFS checks level by level across the tree, while DFS follows one branch all the way down before checking another. Huffman coding gives shorter bit codes to common letters and longer bit codes to rare letters so messages take up less space.
 
 2. **Why do frequent letters get shorter codes? Use your own code table.** 
-BFS is better when you want to find items close to the top or check things level by level, such as finding the shallowest match first. DFS is better when you want to explore a full branch right away, use less memory on wide trees, or handle nested structures like folders. Picking the right one depends on whether depth or closeness matters most for your task.
+   - BFS is better when you want to find items close to the top or check things level by level, such as finding the shallowest match first. DFS is better when you want to explore a full branch right away, use less memory on wide trees, or handle nested structures like folders. Picking the right one depends on whether depth or closeness matters most for your task.
 
 3. **Your decoder reads a stream of bits with no separators and still gets it right. Why is there never any ambiguity?**
-
-Huffman coding only changes how many bits each symbol uses while keeping a clear, prefix free code map so no code is the start of another code. Because each code is unique, the decoder can read the bit stream and rebuild the exact original text every single time. Nothing is thrown away or guessed, so the file shrinks with zero data loss.
+   - Huffman coding only changes how many bits each symbol uses while keeping a clear, prefix free code map so no code is the start of another code. Because each code is unique, the decoder can read the bit stream and rebuild the exact original text every single time. Nothing is thrown away or guessed, so the file shrinks with zero data loss.

@@ -15,8 +15,8 @@ text=== PART 1: Basic BST operations ===[20, 30, 40, 50, 70]3True3=== PART 2: Sa
 
 
 2. **A tree built from sorted input performs no better than a plain list. Explain why, using your own two trees.**
-- When you insert items in sorted order into a plain binary search tree like Tree B, every new item goes down the same side and makes a tall line of height 12. That took 12 search comparisons for the largest value, which is no faster than checking a plain list one by one. Tree A had height 4 and only needed 3 comparisons because its values branched out instead of piling onto one side.
+   - When you insert items in sorted order into a plain binary search tree like Tree B, every new item goes down the same side and makes a tall line of height 12. That took 12 search comparisons for the largest value, which is no faster than checking a plain list one by one. Tree A had height 4 and only needed 3 comparisons because its values branched out instead of piling onto one side.
 
 
 3. **Chapter 8 says balanced trees are used for database indexes. Based on what you built, why is a tree a good fit for that job?**
-- A balanced tree keeps branches short even when data is inserted in order, like how the AVL tree stayed at height 4 instead of stretching out. Short paths mean lookups stay fast while keeping values in sorted order for range checks. That combination makes balanced trees great for finding records quickly in large databases.
+   - A balanced tree keeps branches short even when data is inserted in order, like how the AVL tree stayed at height 4 instead of stretching out. Short paths mean lookups stay fast while keeping values in sorted order for range checks. That combination makes balanced trees great for finding records quickly in large databases.

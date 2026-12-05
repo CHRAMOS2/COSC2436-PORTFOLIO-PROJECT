@@ -64,8 +64,8 @@ root
    - Recursion is when a function solves a big problem by calling itself on a smaller version of the same problem until it hits a stopping point, called the base case. In the box inside a box example, opening a box to find another box is the recursive step, and finding a box with no smaller boxes inside is the base case. Once you hit that base case, you stop opening new boxes and work your way back out.
 
 2. **An empty folder is a legitimate base case, not an error. Why does treating it as an error break the program?**
-An empty folder is a normal part of almost every file system, so hitting one just means there are no more items to check in that branch. If the program treats an empty folder as an error, it crashes or stops early instead of returning an empty result and moving on. That keeps the search from finishing other folders that might actually have matching files.
+  - An empty folder is a normal part of almost every file system, so hitting one just means there are no more items to check in that branch. If the program treats an empty folder as an error, it crashes or stops early instead of returning an empty result and moving on. That keeps the search from finishing other folders that might actually have matching files.
 
 
 3. **A folder nested 10,000 levels deep would crash your code. Why?**
-Every time a recursive function calls itself, Python adds a new frame onto the call stack to remember where it left off. A folder nested 10,000 levels deep stacks up way more calls than Python's recursion limit and call stack memory can handle. Because that stack fills up, the program crashes with a recursion or stack overflow error.
+  - very time a recursive function calls itself, Python adds a new frame onto the call stack to remember where it left off. A folder nested 10,000 levels deep stacks up way more calls than Python's recursion limit and call stack memory can handle. Because that stack fills up, the program crashes with a recursion or stack overflow error.

@@ -25,4 +25,4 @@ user@e2b:~$ cd /home/user && python3 main.py
    - It does more than twice the work about four times as much. Doubling the list doubles the number of passes and also doubles how many items each pass has to check. Because both go up at the same time, the work grows much faster than double.
 
 3. **Chapter 2 says arrays are used more often than linked lists in practice. Based on what you built, why would that be?**
- - Arrays let you jump straight to any spot by its index number right away. Linked lists have to step through items one by one from the start to reach what they need. Because jumping directly to a spot is so much faster in practice, people usually pick arrays first.
+   - Arrays let you jump straight to any spot by its index number right away. Linked lists have to step through items one by one from the start to reach what they need. Because jumping directly to a spot is so much faster in practice, people usually pick arrays first.

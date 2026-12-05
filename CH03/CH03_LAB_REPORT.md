@@ -68,4 +68,4 @@ root
 
 
 3. **A folder nested 10,000 levels deep would crash your code. Why?**
-  - very time a recursive function calls itself, Python adds a new frame onto the call stack to remember where it left off. A folder nested 10,000 levels deep stacks up way more calls than Python's recursion limit and call stack memory can handle. Because that stack fills up, the program crashes with a recursion or stack overflow error.
+  - Every time a recursive function calls itself, Python adds a new frame onto the call stack to remember where it left off. A folder nested 10,000 levels deep stacks up way more calls than Python's recursion limit and call stack memory can handle. Because that stack fills up, the program crashes with a recursion or stack overflow error.

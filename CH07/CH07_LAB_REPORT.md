@@ -58,11 +58,11 @@ Compressed bit count:
 ## Reflection Questions
 
 1. **Explain the difference between BFS and DFS to someone who has never programmed.**
-   - *Searching a building floor by floor, versus following one hallway to its end.*
-   -BFS explores outward layer by layer like ripples in a pond, checking every nearby room on a floor before moving up, while DFS picks a single path and charges straight ahead until it hits a dead end before turning back to try another route.
+   - A tree is like a family tree or a folder tree where items branch out from one top spot into smaller branches and leaves. BFS checks level by level across the tree, while DFS follows one branch all the way down before checking another. Huffman coding gives shorter bit codes to common letters and longer bit codes to rare letters so messages take up less space.
 
-2. **Why do frequent letters get shorter codes? Use your own code table.** Huffman coding merges the least frequent characters first, pushing them deeper down the tree, while frequent characters remain near the top. In our code table, common characters like ' ' (freq 5) and 'f' (freq 4) stay close to the root and receive short 3-bit codes (010 and 000), whereas rare characters like 'a' and 't' (freq 1) end up at the bottom with 6-bit codes (111110 and 111111), minimizing the total compressed bits.
+2. **Why do frequent letters get shorter codes? Use your own code table.** 
+BFS is better when you want to find items close to the top or check things level by level, such as finding the shallowest match first. DFS is better when you want to explore a full branch right away, use less memory on wide trees, or handle nested structures like folders. Picking the right one depends on whether depth or closeness matters most for your task.
 
 3. **Your decoder reads a stream of bits with no separators and still gets it right. Why is there never any ambiguity?**
 
-There is no ambiguity because Huffman codes are prefix-free: every character is located strictly at a leaf node in the tree, meaning no character's code can be the beginning of another. As the decoder reads bits, the moment it lands on a leaf, that character is definitively completed it outputs the character, resets to the root, and reads the next bit.
+Huffman coding only changes how many bits each symbol uses while keeping a clear, prefix free code map so no code is the start of another code. Because each code is unique, the decoder can read the bit stream and rebuild the exact original text every single time. Nothing is thrown away or guessed, so the file shrinks with zero data loss.

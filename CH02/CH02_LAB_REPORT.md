@@ -21,12 +21,10 @@ user@e2b:~$ cd /home/user && python3 main.py
 ## Reflection Questions
 
 1. **Explain selection sort to someone who has never programmed.**
-   - *Sorting a hand of cards, or picking players for a team, both work.*\
-   Selection sort is like organizing a hand of playing cards by repeatedly scanning all remaining cards to find the lowest one and moving it to the front of a new, sorted pile.
+   - Selection sort is like picking the smallest item from a pile and moving it to the front, one by one. You look through the unsorted items to find the smallest one, put it in the next sorted spot, and repeat that step until nothing is left. Eventually, every item sits in order from smallest to largest.
 
 2. **Your list gets twice as long. Does selection sort do twice the work, or more?**
-   - *Answer from what your code does — how many passes, and how much each pass looks at.* 
-   - doubling the input size doubles both the number of passes and the items scanned per pass O(n^2)
+   - It does more than twice the work about four times as much. Doubling the list doubles the number of passes and also doubles how many items each pass has to check. Because both go up at the same time, the work grows much faster than double.
 
 3. **Chapter 2 says arrays are used more often than linked lists in practice. Based on what you built, why would that be?**
- - Arrays are typically more preferred because the privide instant random access O(1) by index to any element where as linked lists require slow O(n) 
+ - Arrays let you jump straight to any spot by its index number right away. Linked lists have to step through items one by one from the start to reach what they need. Because jumping directly to a spot is so much faster in practice, people usually pick arrays first.

@@ -13,11 +13,12 @@ text=== PART 1: Basic BST operations ===[20, 30, 40, 50, 70]3True3=== PART 2: Sa
 ## Reflection Questions
 
 1. **Explain a binary search tree to someone who has never programmed.**
-   - *A "guess higher / guess lower" game works. Say what a node corresponds to.*
-   - Imagine you are looking up a contact in a massive, physical phone book. Instead of flipping through every single page from the beginning, you open it right to the middle. You check the name
+   - A binary search tree organizes items like a guessing game where each node is a spot that holds a value and points left to smaller values or right to bigger values. Just like picking a middle number and hearing higher or lower, you compare what you want against the current node and pick one side to keep searching. That lets you skip whole branches of items instead of checking every single one.
+
 
 2. **A tree built from sorted input performs no better than a plain list. Explain why, using your own two trees.**
-- When you build a binary search tree from already sorted data, the tree loses its branches and flattens out into a single, straight line. This defeats the entire purpose of the structure. Because it cannot split the data into halves, searching through it requires checking every single item one by one
+- When you insert items in sorted order into a plain binary search tree like Tree B, every new item goes down the same side and makes a tall line of height 12. That took 12 search comparisons for the largest value, which is no faster than checking a plain list one by one. Tree A had height 4 and only needed 3 comparisons because its values branched out instead of piling onto one side.
+
 
 3. **Chapter 8 says balanced trees are used for database indexes. Based on what you built, why is a tree a good fit for that job?**
-- Based on the structures we just built, a balanced tree is a perfect fit for a database index because it guarantees incredibly fast data retrieval while keeping the data perfectly organized for range queries.
+- A balanced tree keeps branches short even when data is inserted in order, like how the AVL tree stayed at height 4 instead of stretching out. Short paths mean lookups stay fast while keeping values in sorted order for range checks. That combination makes balanced trees great for finding records quickly in large databases.

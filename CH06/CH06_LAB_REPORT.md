@@ -20,12 +20,10 @@ Part 3 (Computed Order): ['create_repo_template', 'write_starter_code', 'write_t
 ## Reflection Questions
 
 1. **Explain breadth-first search to someone who has never programmed.**
-   - *Asking your friends, then their friends, is exactly it. Say what the queue corresponds to.*
-   - a strategy where you explore your surroundings layer by layer, spreading out evenly like ripples in a pond, rather than picking one path and running down to the very end of it.
+   - Breadth first search checks everything one layer at a time, like asking your direct friends first before asking their friends. The queue acts like a waiting line in first in, first out order so you check closer connections before moving farther out. This layer by layer check helps find the shortest path by number of steps.
 
-2. **Two people in your network each know the other. Walk through what happens without the `searched` set.**
-- the search falls into an infinite loop, causing the computer to crash or get stuck forever.
+2. **Two people in your network each know the other. Walk through what happens without the searched set.**
+If person A and person B both know each other and there is no searched set, person A adds person B to the queue and person B adds person A right back. They keep putting each other back into the line over and over again. Because nothing marks them as already visited, the program loops forever until it gets stuck or crashes.
 
 3. **Where does this show up in real software?**
-   - *"People you may know," shortest routes, network hops — pick one and say how it maps.*
-   -Apps like Google Maps and Apple Maps represent cities as massive networks where intersections are nodes and roads are connections.
+   - Social apps use breadth first search for features like friend suggestions by checking people who are one or two steps away in your network. It also shows up in map and routing tools when finding the fewest stops or hops between two places. Checking nearby connections first makes finding close matches much faster.

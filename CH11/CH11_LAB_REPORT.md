@@ -33,13 +33,10 @@ Substring requires matching letters to be strictly consecutive (resetting cell t
 ## Reflection Questions
 
 1. **Explain dynamic programming to someone who has never programmed.**
-   - *Writing answers down so you never solve the same problem twice is the core of it.*
-   -Dynamic programming means writing down answers on a cheat sheet as you go, so you never have to solve the same problem twice.
+   - Dynamic programming means saving answers to smaller subproblems in a table or grid so you do not solve the exact same thing over and over again. Imagine filling out a score sheet or lookup grid step by step where each box uses earlier boxes to build the final answer. Because you reuse saved work instead of repeating it, big problems finish much faster.
 
 2. **What has to be true about a problem for the grid to work at all?**
-   - *Think about what the grid assumes about the subproblems.*
-   - A big problem must break into smaller pieces that do not mess with each other.
+   - *The bigger problem has to split into smaller subproblems that overlap and repeat, and each cell in the grid needs to depend cleanly on earlier cells. The best overall answer also has to be built from the best answers to those smaller pieces. If you cannot break the problem into smaller steps or reuse earlier results in order, the grid will not work properly.
 
 3. **Where does this show up in real software?**
-   - *Spell-check suggestions, `git diff`, DNA sequence comparison — pick one and say how it maps.*
-   - Tools like git diff use this to check two files line by line and show only the lines that changed.
+   - Tools like git diff compare two files line by line and highlight only what changed by matching up overlapping sections efficiently. Spell checkers and text editors also use similar grid methods to suggest close matches when you misspell a word. Saving and reusing smaller comparison steps makes checking large files or text fast.

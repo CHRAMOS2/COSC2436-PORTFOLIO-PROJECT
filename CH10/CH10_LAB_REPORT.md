@@ -35,11 +35,10 @@ Huffman tree construction is a greedy algorithm that builds prefix codes by repe
 ## Reflection Questions
 
 1. **Explain the greedy strategy to someone who has never programmed.**
-   - *Packing a suitcase, or filling a schedule, both work.*
-   - A greedy strategy means always picking the choice that looks best right now without worrying about what happens later.
+   - A greedy strategy picks whichever choice looks best right in that moment without stopping to worry about how it affects later steps. It is like filling up a schedule or packing a bag by grabbing the top option you see right now and moving on. Sometimes that quick choice works out great, while other times it misses a better overall plan later.
 
 2. **Greedy was perfect for scheduling and wrong for the knapsack. What changed about the problem?**
-   - Scheduling only looks at one thing at a time (end times), while the knapsack problem forces you to balance both weight and value together.
+   - In scheduling, picking the event that finishes earliest always leaves the most room for what comes next, so local choices stay optimal. In the knapsack problem, you have to balance both weight and value together, and taking a high value item early can eat up space needed for a better combination. Because weight limits and item pairs interact, rushing for the biggest single gain right now can block the best total pack.
 
 3. **You already wrote a greedy algorithm in an earlier lab — building the Huffman tree in Chapter 7 repeatedly merges the two lowest-frequency nodes. Is that one exactly optimal, or an approximation?**
-- Building a Huffman tree is an exactly optimal algorithm, not an approximation.
+- Building a Huffman tree by merging the two lowest frequency nodes is an exact optimal algorithm, not an approximation. Merging the smallest frequencies first always builds the shortest possible total bit length for the data. Even though greedy algorithms are often approximations for hard problems like set cover, Huffman coding gets the exact best answer every time.

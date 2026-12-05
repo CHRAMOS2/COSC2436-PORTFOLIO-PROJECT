@@ -23,11 +23,10 @@ likes
 ## Reflection Questions
 
 1. **Explain k-nearest neighbors to someone who has never programmed.**
-   - *"You're similar to the people around you" is the whole idea.*
-   - simple way to guess what something is by looking at the most similar things around it.
+   - K nearest neighbors guesses what something belongs to by looking at the closest or most similar examples around it, like judging a new spot by the neighbors next door. You measure how close an item is to other examples using its features and pick the top k closest ones. Whichever label shows up most among those k neighbors wins the guess.
 
 2. **Two classmates pick k = 1 and k = 15 on the same data and get different answers. What is each one doing wrong, or right?**
-- Neither classmate is completely wrong, they are just caught on opposite sides of a classic tug of war
+- Picking k = 1 reacts strongly to a single nearby point, which can be noisy or an outlier, even though it catches fine local details. Picking k = 15 smooths out noise by polling a wider group, which can blur boundaries or get pulled by bigger groups if k is too large for the dataset. Neither choice is automatically ruined on its own, because the best k depends on how clean and large the data is.
 
 3. **Chapter 12 says Netflix-style recommendations work this way. Describe how someone's viewing history becomes the "features."**
-- To make recommendations, Netflix turns your viewing history into a massive checklist. In KNN, every single movie or show on the platform acts as one column on that scorecard these columns are your features.
+- A viewer's watch history can be turned into numbers or traits that describe what they watch, such as watch counts, ratings, or how much they watch different genres or shows. Those traits become the features that place each viewer in a feature space so the system can find similar viewers or items. Comparing those feature patterns helps the app suggest shows that similar people enjoyed.

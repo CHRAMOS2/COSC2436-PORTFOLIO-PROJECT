@@ -63,12 +63,11 @@ root
 ## Reflection Questions
 
 1. **Explain recursion to someone who has never programmed.**
-   - *The book uses a box containing boxes. Say what the base case corresponds to.*
-   - Recursion is a method of solving a problem where the solution depends on solving smaller versions of the exact same problem.
+   - Recursion is when a function solves a big problem by calling itself on a smaller version of the same problem until it hits a stopping point, called the base case. In the box inside a box example, opening a box to find another box is the recursive step, and finding a box with no smaller boxes inside is the base case. Once you hit that base case, you stop opening new boxes and work your way back out.
 
 2. **An empty folder is a legitimate base case, not an error. Why does treating it as an error break the program?**
-Treating an empty folder as an error breaks the program because empty folders are a normal, valid part of any file system, and throwing an error halts execution instead of letting the program gracefully return a neutral value and continue searching other branches
+An empty folder is a normal part of almost every file system, so hitting one just means there are no more items to check in that branch. If the program treats an empty folder as an error, it crashes or stops early instead of returning an empty result and moving on. That keeps the search from finishing other folders that might actually have matching files.
 
 
 3. **A folder nested 10,000 levels deep would crash your code. Why?**
-A folder nested 10,000 levels deep would crash the code because it exceeds Python's maximum recursion limit, exhausting the limited call stack memory and causing a stack overflow error. 
+Every time a recursive function calls itself, Python adds a new frame onto the call stack to remember where it left off. A folder nested 10,000 levels deep stacks up way more calls than Python's recursion limit and call stack memory can handle. Because that stack fills up, the program crashes with a recursion or stack overflow error.

@@ -36,7 +36,7 @@ user@e2b:~$
    - Quicksort picks one item as a pivot, puts smaller items on one side and bigger items on the other, and repeats that on each smaller group. Imagine sorting a stack of numbered cards by picking a middle card, putting lower numbers in one pile and higher numbers in another, and sorting each pile the same way. Once every smaller group is sorted, the whole list ends up in order.
 
 2. **A random pivot usually avoids the worst case. Why does randomness help here?**
-When the list is already sorted or reverse sorted, picking the first item as the pivot leaves almost all elements on one side and none on the other. That creates many deep recursive calls in a row and hits Python's recursion limit, causing a RecursionError. A random pivot usually splits the list into smaller parts on both sides, so the recursion stays much shallower and finishes cleanly.
+   - When the list is already sorted or reverse sorted, picking the first item as the pivot leaves almost all elements on one side and none on the other. That creates many deep recursive calls in a row and hits Python's recursion limit, causing a RecursionError. A random pivot usually splits the list into smaller parts on both sides, so the recursion stays much shallower and finishes cleanly.
 
 3. **Where does sorting show up in software you actually use?**
 On average, quicksort splits the list into two smaller pieces each time, so it only needs about log n levels of work instead of checking everything one by one. Even though bad pivot choices can make it slow in the worst case, good splits happen far more often in practice. Because of that, it runs very fast on most real data.
